@@ -1,0 +1,21 @@
+#Virtual Environment
+ .venv/
+
+#Python Cache
+ __pycache__/
+ *.pyc
+
+
+ #build output
+ build/
+ dist/
+
+# Environmental variables
+.env
+
+#Operating System files
+.DS_Store
+Thumbs.db
+
+#Personal saved Data
+data/save.json
